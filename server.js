@@ -7,7 +7,7 @@ try {
     if (m && !process.env[m[1]]) process.env[m[1]] = m[2].replace(/^['"]|['"]$/g, '');
   });
 } catch (e) {}
-const KEY = process.env.59cf1eadc2a0ada3669fac8dd019972a, PORT = process.env.PORT || 3000;
+const KEY = process.env.TMDB_API_Key, PORT = process.env.PORT || 3000;
 if (!KEY) { console.error('Missing TMDB_API_KEY. Add it to the .env file.'); process.exit(1); }
 
 http.createServer(async (req, res) => {
